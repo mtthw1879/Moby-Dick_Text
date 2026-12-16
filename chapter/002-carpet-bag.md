@@ -1,6 +1,4 @@
-### Chapter 2. 
-The Carpet-Bag.
-===============
+# Chapter 2. The Carpet-Bag.
 
 I stuffed a shirt or two into my old carpet-bag, tucked it under my arm, and
 started for Cape Horn and the Pacific. Quitting the good city of old Manhatto, I
@@ -87,7 +85,7 @@ tempestuous wind Euroclydon kept up a worse howling than ever it did about poor
 Paul’s tossed craft. Euroclydon, nevertheless, is a mighty pleasant zephyr to
 any one in-doors, with his feet on the hob quietly toasting for bed. “In judging
 of that tempestuous wind called Euroclydon,” says an old writer — of whose works
-I possess the only copy extant — ”it maketh a marvellous difference, whether
+I possess the only copy extant — “it maketh a marvellous difference, whether
 thou lookest out at it from a glass window where the frost is all on the
 outside, or whether thou observest it from that sashless window, where the frost
 is on both sides, and of which the wight Death is the only glazier.” True
@@ -119,6 +117,3 @@ the tepid tears of orphans.
 But no more of this blubbering now, we are going a-whaling, and there is plenty
 of that yet to come. Let us scrape the ice from our frosted feet, and see what
 sort of a place this “Spouter” may be.
-
-
-

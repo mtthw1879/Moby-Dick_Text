@@ -1,7 +1,4 @@
-### Chapter 38. 
-Dusk.
-=====
-
+# Chapter 38. Dusk.
 
 *By the mainmast; __STARBUCK__ leaning against it.*
 
@@ -21,9 +18,7 @@ gold-fish has its glassy globe. His heaven-insulting purpose, God may wedge
 aside. I would up heart, were it not like lead. But my whole clock’s run down;
 my heart the all-controlling weight, I have no key to lift again.
 
-
 *[A burst of revelry from the forecastle.]*
-
 
 Oh, God! to sail with such a heathen crew that have small touch of human
 mothers in them! Whelped somewhere by the sharkish sea. The white whale is
@@ -38,4 +33,3 @@ as wild, untutored things are forced to feed — Oh, life! ’tis now that I do
 feel the latent horror in thee! but ’tis not me! that horror’s out of me! and
 with the soft feeling of the human in me, yet will I try to fight ye, ye grim,
 phantom futures! Stand by me, hold me, bind me, O ye blessed influences!
-

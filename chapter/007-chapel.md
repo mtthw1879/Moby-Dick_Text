@@ -1,7 +1,4 @@
-### Chapter 7. 
-The Chapel.
-===========
-
+# Chapter 7. The Chapel.
 
 In this same New Bedford there stands a Whaleman’s Chapel, and few are the
 moody fishermen, shortly bound for the Indian Ocean or Pacific, who fail to
@@ -18,7 +15,7 @@ grief were insular and incommunicable. The chaplain had not yet arrived; and
 there these silent islands of men and women sat steadfastly eyeing several
 marble tablets, with black borders, masoned into the wall on either side the
 pulpit. Three of them ran something like the following, but I do not pretend to
-quote: — 
+quote: —
 
 ----
 
@@ -94,6 +91,3 @@ thinnest of air. Methinks my body is but the lees of my better being. In fact
 take my body who will, take it I say, it is not me. And therefore three cheers
 for Nantucket; and come a stove boat and stove body when they will, for stave
 my soul, Jove himself cannot.
-
-
-

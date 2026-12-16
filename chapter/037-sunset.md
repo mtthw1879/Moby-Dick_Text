@@ -1,7 +1,4 @@
-### Chapter 37. 
-Sunset.
-=======
-
+# Chapter 37. Sunset.
 
 *[The cabin; by the stern windows; __AHAB__ sitting alone, and gazing out.]*
 
@@ -48,5 +45,3 @@ Swerve me? The path to my fixed purpose is laid with iron rails, whereon my
 soul is grooved to run. Over unsounded gorges, through the rifled hearts of
 mountains, under torrents’ beds, unerringly I rush! Naught’s an obstacle,
 naught’s an angle to the iron way!
-
-

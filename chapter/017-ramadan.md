@@ -1,7 +1,4 @@
-### Chapter 17. 
-The Ramadan.
-============
-
+# Chapter 17. The Ramadan.
 
 As Queequeg’s Ramadan, or Fasting and Humiliation, was to continue all day, I
 did not choose to disturb him till towards night-fall; for I cherish the
@@ -212,6 +209,3 @@ At last we rose and dressed; and Queequeg, taking a prodigiously hearty
 breakfast of chowders of all sorts, so that the landlady should not make much
 profit by reason of his Ramadan, we sallied out to board the *Pequod,* sauntering
 along, and picking our teeth with halibut bones.
-
-
-

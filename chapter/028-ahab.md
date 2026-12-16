@@ -1,7 +1,4 @@
-### Chapter 28. 
-Ahab.
-=====
-
+# Chapter 28. Ahab.
 
 For several days after leaving Nantucket, nothing above hatches was seen of
 Captain Ahab. The mates regularly relieved each other at the watches, and for
@@ -117,6 +114,3 @@ will at least send forth some few green sprouts, to welcome such glad-hearted
 visitants; so Ahab did, in the end, a little respond to the playful allurings
 of that girlish air. More than once did he put forth the faint blossom of a
 look, which, in any other man, would have soon flowered out in a smile.
-
-
-

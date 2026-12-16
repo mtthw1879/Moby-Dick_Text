@@ -1,7 +1,4 @@
-### Chapter 69. 
-The Funeral.
-============
-
+# Chapter 69. The Funeral.
 
 Haul in the chains! Let the carcase go astern!
 
@@ -42,6 +39,3 @@ foes, in his death his ghost becomes a powerless panic to a world.
 
 Are you a believer in ghosts, my friend? There are other ghosts than the
 Cock-Lane one, and far deeper men than Doctor Johnson who believe in them.
-
-
-

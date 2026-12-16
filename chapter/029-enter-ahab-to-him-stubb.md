@@ -1,7 +1,4 @@
-### Chapter 29. 
-Enter Ahab; to Him, Stubb.
-==========================
-
+# Chapter 29. Enter Ahab; to Him, Stubb.
 
 Some days elapsed, and ice and icebergs all astern, the Pequod now went rolling
 through the bright Quito spring, which, at sea, almost perpetually reigns on
@@ -101,6 +98,3 @@ afoul of that old man has a sort of turned me wrong side out. By the Lord, I
 must have been dreaming, though — How? how?  how? — but the only way’s to stash
 it; so here goes to hammock again; and in the morning, I’ll see how this
 plaguey juggling thinks over by daylight.”
-
-
-

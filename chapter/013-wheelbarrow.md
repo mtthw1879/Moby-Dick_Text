@@ -1,7 +1,4 @@
-### Chapter 13. 
-Wheelbarrow.
-============
-
+# Chapter 13. Wheelbarrow.
 
 Next morning, Monday, after disposing of the embalmed head to a barber, for a
 block, I settled my own and comrade’s bill; using, however, my comrade’s money.
@@ -150,6 +147,3 @@ water — fresh water — something to wipe the brine off; that done, he put o
 clothes, lighted his pipe, and leaning against the bulwarks, and mildly eyeing
 those around him, seemed to be saying to himself — “It’s a mutual, joint-stock
 world, in all meridians. We cannibals must help these Christians.”
-
-
-

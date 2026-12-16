@@ -1,7 +1,4 @@
-### Chapter 44. 
-The Chart.
-==========
-
+# Chapter 44. The Chart.
 
 Had you followed Captain Ahab down into his cabin after the squall that took
 place on the night succeeding that wild ratification of his purpose with his
@@ -176,6 +173,3 @@ light, to be sure, but without an object to colour, and therefore a blankness
 in itself. God help thee, old man, thy thoughts have created a creature in
 thee; and he whose intense thinking thus makes him a Prometheus; a vulture
 feeds upon that heart for ever; that vulture the very creature he creates.
-
-
-

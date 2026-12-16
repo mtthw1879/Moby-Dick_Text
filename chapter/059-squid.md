@@ -1,7 +1,4 @@
-### Chapter 59. 
-Squid.
-======
-
+# Chapter 59. Squid.
 
 Slowly wading through the meadows of brit, the *Pequod* still held on her way
 north-eastward towards the island of Java; a gentle air impelling her keel, so
@@ -91,6 +88,3 @@ By some naturalists who have vaguely heard rumors of the mysterious creature,
 here spoken of, it is included among the class of cuttle-fish, to which,
 indeed, in certain external respects it would seem to belong, but only as the
 Anak of the tribe.
-
-
-

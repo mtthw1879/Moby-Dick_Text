@@ -1,7 +1,4 @@
-### Chapter 58. 
-Brit.
-=====
-
+# Chapter 58. Brit.
 
 Steering north-eastward from the Crozetts, we fell in with vast meadows of
 brit, the minute, yellow substance, upon which the Right Whale largely feeds.
@@ -19,7 +16,6 @@ through the long wet grass of marshy meads; even so these monsters swam, making
 a strange, grassy, cutting sound; and leaving behind them endless swaths of
 blue upon the yellow sea.\*
 
-
 > \*That part of the sea known among whalemen as the “Brazil Banks” does not
 > bear that name as the Banks of Newfoundland do, because of there being
 > shallows and soundings there, but because of this remarkable meadow-like
@@ -27,7 +23,6 @@ blue upon the yellow sea.\*
 > latitudes, where the Right Whale is often chased.
 
 ----
-
 
 But it was only the sound they made as they parted the brit which at all
 reminded one of mowers. Seen from the mast-heads, especially when they paused
@@ -99,5 +94,3 @@ to something in yourself? For as this appalling ocean surrounds the verdant
 land, so in the soul of man there lies one insular Tahiti, full of peace and
 joy, but encompassed by all the horrors of the half known life. God keep thee!
 Push not off from that isle, thou canst never return!
-
-

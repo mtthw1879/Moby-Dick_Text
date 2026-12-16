@@ -1,6 +1,4 @@
-### Chapter 9. 
-The Sermon.
-===========
+# Chapter 9. The Sermon.
 
 Father Mapple rose, and in a mild voice of unassuming authority ordered the
 scattered people to condense. “Starboard gangway, there! side away to larboard
@@ -18,33 +16,32 @@ bottom of the sea.
 This ended, in prolonged solemn tones, like the continual tolling of
 a bell in a ship that is foundering at sea in a fog — in such tones he
 commenced reading the following hymn; but changing his manner towards
-the concluding stanzas, burst forth with a pealing exultation and joy — 
+the concluding stanzas, burst forth with a pealing exultation and joy —
 
->  “The ribs and terrors in the whale,   
->  Arched over me a dismal gloom,   
->  While all God’s sun-lit waves rolled by,   
->  And lift me deepening down to doom.   
->    
->  “I saw the opening maw of hell,   
->  With endless pains and sorrows there;   
->  Which none but they that feel can tell —    
->  Oh, I was plunging to despair.   
->    
->  “In black distress, I called my God,   
->  When I could scarce believe him mine,   
->  He bowed his ear to my complaints —    
->  No more the whale did me confine.   
->    
->  “With speed he flew to my relief,   
->  As on a radiant dolphin borne;   
->  Awful, yet bright, as lightning shone   
->  The face of my Deliverer God.   
->    
->  “My song for ever shall record   
->  That terrible, that joyful hour;   
->  I give the glory to my God,   
->  His all the mercy and the power.”   
-
+>  “The ribs and terrors in the whale,  
+>  Arched over me a dismal gloom,  
+>  While all God’s sun-lit waves rolled by,  
+>  And lift me deepening down to doom.  
+>  
+>  “I saw the opening maw of hell,  
+>  With endless pains and sorrows there;  
+>  Which none but they that feel can tell —  
+>  Oh, I was plunging to despair.  
+>  
+>  “In black distress, I called my God,  
+>  When I could scarce believe him mine,  
+>  He bowed his ear to my complaints —  
+>  No more the whale did me confine.  
+>  
+>  “With speed he flew to my relief,  
+>  As on a radiant dolphin borne;  
+>  Awful, yet bright, as lightning shone  
+>  The face of my Deliverer God.  
+>  
+>  “My song for ever shall record  
+>  That terrible, that joyful hour;  
+>  I give the glory to my God,  
+>  His all the mercy and the power.”  
 
 Nearly all joined in singing this hymn, which swelled high above the howling of
 the storm. A brief pause ensued; the preacher slowly turned over the leaves of
@@ -307,6 +304,3 @@ is man that he should live out the lifetime of his God?”
 He said no more, but slowly waving a benediction, covered his face with his
 hands, and so remained kneeling, till all the people had departed, and he was
 left alone in the place.
-
-
-

@@ -1,7 +1,4 @@
-### Chapter 4.  
-The Counterpane.  
-================
-
+# Chapter 4. The Counterpane.
 
 Upon waking next morning about daylight, I found Queequeg’s arm thrown over me
 in the most loving and affectionate manner. You had almost thought I had been
@@ -130,6 +127,3 @@ long straight edges are always kept.
 The rest of his toilet was soon achieved, and he proudly marched out of the
 room, wrapped up in his great pilot monkey jacket, and sporting his harpoon like
 a marshal’s baton.
-
-
-

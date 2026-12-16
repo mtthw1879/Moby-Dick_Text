@@ -1,6 +1,4 @@
-### Chapter 78. 
-Cistern and Buckets.
-====================
+# Chapter 78. Cistern and Buckets.
 
 Nimble as a cat, Tashtego mounts aloft; and without altering his erect posture,
 runs straight out upon the overhanging mainyard-arm, to the part where it
@@ -143,6 +141,3 @@ Ohio honey-hunter, who seeking honey in the crotch of a hollow tree, found such
 exceeding store of it, that leaning too far over, it sucked him in, so that he
 died embalmed.  How many, think ye, have likewise fallen into Plato’s honey
 head, and sweetly perished there?
-
-
-

@@ -1,7 +1,4 @@
-### Chapter 24. 
-The Advocate.
-=============
-
+# Chapter 24. The Advocate.
 
 As Queequeg and I are now fairly embarked in this business of whaling; and as
 this business of whaling has somehow come to be regarded among landsmen as a
@@ -162,6 +159,3 @@ have left undone; if, at my death, my executors, or more properly my creditors,
 find any precious MSS. in my desk, then here I prospectively ascribe all the
 honour and the glory to whaling; for a whale-ship was my Yale College and my
 Harvard.
-
-
-

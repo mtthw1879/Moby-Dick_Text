@@ -1,7 +1,4 @@
-###Chapter 66. 
-The Shark Massacre.
-===================
-
+# Chapter 66. The Shark Massacre.
 
 When in the Southern Fishery, a captured Sperm Whale, after long and weary
 toil, is brought alongside late at night, it is not, as a general thing at
@@ -46,7 +43,6 @@ on deck for the sake of his skin, one of these sharks almost took poor
 Queequeg’s hand off, when he tried to shut down the dead lid of his murderous
 jaw.
 
-
 > \* The whaling-spade used for cutting-in is made of the very best steel; is
 > about the bigness of a man’s spread hand; and in general shape, corresponds
 > to the garden implement after which it is named; only its sides are perfectly
@@ -55,10 +51,6 @@ jaw.
 > just like a razor. In its socket, a stiff pole, from twenty to thirty feet
 > long, is inserted for a handle.
 
-
 “Queequeg no care what god made him shark,” said the savage, agonizingly
 lifting his hand up and down; “wedder Fejee god or Nantucket god; but de god
 wat made shark must be one dam Ingin.”
-
-
-

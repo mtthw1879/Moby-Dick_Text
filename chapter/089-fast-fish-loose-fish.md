@@ -1,7 +1,4 @@
-### Chapter 89. 
-Fast-Fish and Loose-Fish.
-=========================
-
+# Chapter 89. Fast-Fish and Loose-Fish.
 
 The allusion to the waif and waif-poles in the last chapter but one,
 necessitates some account of the laws and regulations of the whale fishery, of
@@ -136,6 +133,3 @@ all men’s minds and opinions but Loose-Fish? What is the principle of religiou
 belief in them but a Loose-Fish? What to the ostentatious smuggling verbalists
 are the thoughts of thinkers but Loose-Fish? What is the great globe itself but
 a Loose-Fish? And what are you, reader, but a Loose-Fish and a Fast-Fish, too?
-
-
-

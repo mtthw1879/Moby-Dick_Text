@@ -1,7 +1,4 @@
-### Chapter 52. 
-The Albatross.
-==============
-
+# Chapter 52. The Albatross.
 
 South-eastward from the Cape, off the distant Crozetts, a good cruising ground
 for Right Whalemen, a sail loomed ahead, the *Goney* (Albatross) by name. As she
@@ -30,7 +27,7 @@ putting his trumpet to his mouth, it somehow fell from his hand into the sea;
 and the wind now rising amain, he in vain strove to make himself heard without
 it. Meantime his ship was still increasing the distance between. While in
 various silent ways the seamen of the *Pequod* were evincing their observance
-of this ominous incident at the first mere mention of the White Whale's name to
+of this ominous incident at the first mere mention of the White Whale’s name to
 another ship, Ahab for a moment paused; it almost seemed as though he would
 have lowered a boat to board the stranger, had not the threatening wind
 forbade. But taking advantage of his windward position, he again seized his
@@ -43,7 +40,7 @@ them to — ”
 At that moment the two wakes were fairly crossed, and instantly, then, in
 accordance with their singular ways, shoals of small harmless fish, that for
 some days before had been placidly swimming by our side, darted away with what
-seemed shuddering fins, and ranged themselves fore and aft with the stranger's
+seemed shuddering fins, and ranged themselves fore and aft with the stranger’s
 flanks. Though in the course of his continual voyagings Ahab must often before
 have noticed a similar sight, yet, to any monomaniac man, the veriest trifles
 capriciously carry meanings.
@@ -67,6 +64,3 @@ in pursuit of those far mysteries we dream of, or in tormented chase of that
 demon phantom that, some time or other, swims before all human hearts; while
 chasing such over this round globe, they either lead us on in barren mazes or
 midway leave us whelmed.
-
-
-

@@ -1,7 +1,4 @@
-### Chapter 15. 
-Chowder.
-========
-
+# Chapter 15. Chowder.
 
 It was quite late in the evening when the little *Moss* came snugly to anchor,
 and Queequeg and I went ashore; so we could attend to no business that day, at
@@ -84,7 +81,7 @@ cod-chowder was placed before us.
 We resumed business; and while plying our spoons in the bowl, thinks I to
 myself, I wonder now if this here has any effect on the head?  What’s that
 stultifying saying about chowder-headed people? “But look, Queequeg, ain’t that
-a live eel in your bowl? Where's your harpoon?”
+a live eel in your bowl? Where’s your harpoon?”
 
 Fishiest of all fishy places was the Try Pots, which well deserved its name;
 for the pots there were always boiling chowders. Chowder for breakfast, and
@@ -95,7 +92,7 @@ Hosea Hussey had his account books bound in superior old shark-skin. There was
 a fishy flavor to the milk, too, which I could not at all account for, till one
 morning happening to take a stroll along the beach among some fishermen’s
 boats, I saw Hosea’s brindled cow feeding on fish remnants, and marching along
-the sand with each foot in a cod's decapitated head, looking very slip-shod, I
+the sand with each foot in a cod’s decapitated head, looking very slip-shod, I
 assure ye.
 
 Supper concluded, we received a lamp, and directions from Mrs. Hussey
@@ -112,6 +109,3 @@ keep it for you till morning. But the chowder; clam or cod to-morrow for
 breakfast, men?”
 
 “Both,” says I; “and let’s have a couple of smoked herring by way of variety.”
-
-
-

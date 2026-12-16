@@ -1,7 +1,4 @@
-### Chapter 25. 
-Postscript.
-===========
-
+# Chapter 25. Postscript.
 
 In behalf of the dignity of whaling, I would fain advance naught but
 substantiated facts. But after embattling his facts, an advocate who should
@@ -29,4 +26,3 @@ sweetest of all oils?
 
 Think of that, ye loyal Britons! we whalemen supply your kings and queens with
 coronation stuff!
-

@@ -1,7 +1,4 @@
-### Chapter 79. 
-The Prairie.
-============
-
+# Chapter 79. The Prairie.
 
 To scan the lines of his face, or feel the bumps on the head of this Leviathan;
 this is a thing which no Physiognomist or Phrenologist has as yet undertaken.
@@ -79,6 +76,3 @@ Sir William Jones, who read in thirty languages, could not read the simplest
 peasant’s face in its profounder and more subtle meanings, how may unlettered
 Ishmael hope to read the awful Chaldee of the Sperm Whale’s brow? I but put
 that brow before you. Read it if you can.
-
-
-

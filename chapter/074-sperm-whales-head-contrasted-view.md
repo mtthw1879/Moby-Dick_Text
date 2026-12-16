@@ -1,6 +1,4 @@
-###Chapter 74. 
-The Sperm Whale’s Head — Contrasted View.
-=========================================
+# Chapter 74. The Sperm Whale’s Head — Contrasted View.
 
 Here, now, are two great whales, laying their heads together; let us join them,
 and lay together our own.
@@ -21,7 +19,7 @@ more character in the Sperm Whale’s head. As you behold it, you involuntarily
 yield the immense superiority to him, in point of pervading dignity. In the
 present instance, too, this dignity is heightened by the pepper and salt colour
 of his head at the summit, giving token of advanced age and large experience.
-In short, he is what the fishermen technically call a “grey-headed whale."
+In short, he is what the fishermen technically call a “grey-headed whale.”
 
 Let us now note what is least dissimilar in these heads — namely, the two most
 important organs, the eye and the ear. Far back on the side of the head, and
@@ -139,6 +137,3 @@ these teeth, as Michigan oxen drag stumps of old oaks out of wild wood lands.
 There are generally forty-two teeth in all; in old whales, much worn down, but
 undecayed; nor filled after our artificial fashion. The jaw is afterwards sawn
 into slabs, and piled away like joists for building houses.
-
-
-

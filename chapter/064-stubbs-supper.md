@@ -1,7 +1,4 @@
-### Chapter 64. 
-Stubb’s Supper.
-===============
-
+# Chapter 64. Stubb’s Supper.
 
 Stubb’s whale had been killed some distance from the ship. It was a calm; so,
 forming a tandem of three boats, we commenced the slow business of towing the
@@ -35,7 +32,6 @@ and by the tail to the bows, the whale now lies with its black hull close to
 the vessel’s and seen through the darkness of the night, which obscured the
 spars and rigging aloft, the two — ship and whale, seemed yoked together like
 colossal bullocks, whereof one reclines while the other remains standing.\*
-
 
 > \* A little item may as well be related here. The strongest and most reliable
 > hold which the ship has upon the whale when moored alongside, is by the
@@ -157,7 +153,7 @@ preaching. That’s no way to convert sinners, cook!”
 
 “No, cook; go on, go on.”
 
-“Well, den, Belubed fellow-critters:” — 
+“Well, den, Belubed fellow-critters:” —
 
 “Right!” exclaimed Stubb, approvingly, “coax ’em to it; try that,” and Fleece
 continued.
@@ -196,7 +192,7 @@ and eber.”
 and I’ll away to my supper.”
 
 Upon this, Fleece, holding both hands over the fishy mob, raised his shrill
-voice, and cried — 
+voice, and cried —
 
 “Cussed fellow-critters! Kick up de damndest row as ever you can; fill your dam
 bellies ’till dey bust — and den die.”
@@ -304,6 +300,3 @@ again! Whale-balls for breakfast — don’t forget.”
 “Wish, by gor! whale eat him, ’stead of him eat whale. I’m bressed if he ain’t
 more of shark dan Massa Shark hisself,” muttered the old man, limping away;
 with which sage ejaculation he went to his hammock.
-
-
-

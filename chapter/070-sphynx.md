@@ -1,7 +1,4 @@
-### Chapter 70. 
-The Sphynx.
-===========
-
+# Chapter 70. The Sphynx.
 
 It should not have been omitted that previous to completely stripping the body
 of the leviathan, he was beheaded. Now, the beheading of the Sperm Whale is a
@@ -81,6 +78,3 @@ deadly calm might almost convert a better man. — Where away?”
 my breezelessness bring his breeze! O Nature, and O soul of man!  how far
 beyond all utterance are your linked analogies! not the smallest atom stirs or
 lives on matter, but has its cunning duplicate in mind.”
-
-
-

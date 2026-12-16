@@ -1,7 +1,4 @@
-### Chapter 84. 
-Pitchpoling.
-============
-
+# Chapter 84. Pitchpoling.
 
 To make them run easily and swiftly, the axles of carriages are anointed; and
 for much the same purpose, some whalers perform an analogous operation upon
@@ -75,6 +72,3 @@ spear returning to its master like a greyhound held in skilful leash. The
 agonized whale goes into his flurry; the tow-line is slackened, and the
 pitchpoler dropping astern, folds his hands, and mutely watches the monster
 die.
-
-
-

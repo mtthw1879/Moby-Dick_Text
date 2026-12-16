@@ -1,7 +1,4 @@
-### Chapter 55. 
-Of the Monstrous Pictures of Whales.
-====================================
-
+# Chapter 55. Of the Monstrous Pictures of Whales.
 
 I shall ere long paint to you as well as one can without canvas, something like
 the true form of the whale as he actually appears to the eye of the whaleman
@@ -164,5 +161,3 @@ idea of his living contour, is by going a whaling yourself; but by so doing,
 you run no small risk of being eternally stove and sunk by him. Wherefore, it
 seems to me you had best not be too fastidious in your curiosity touching this
 Leviathan.
-
-

@@ -1,9 +1,6 @@
-### Chapter 90. 
-Heads or Tails.
-===============
+# Chapter 90. Heads or Tails.
 
-
-> “De balena vero sufficit, si rex habeat caput, et regina caudam.”    
+> “De balena vero sufficit, si rex habeat caput, et regina caudam.”  
 > *— Bracton, L. 3, C. 3.*
 
 Latin from the books of the Laws of England, which taken along with the
@@ -40,7 +37,7 @@ oil and bone; and in fantasy sipping rare tea with their wives, and good
 ale with their cronies, upon the strength of their respective shares; up
 steps a very learned and most Christian and charitable gentleman, with
 a copy of Blackstone under his arm; and laying it upon the whale’s head,
-he says — Hands off! this fish, my masters, is a Fast-Fish. I seize it
+he says — “Hands off! this fish, my masters, is a Fast-Fish. I seize it
 as the Lord Warden’s.” Upon this the poor mariners in their respectful
 consternation — so truly English — knowing not what to say, fall to
 vigorously scratching their heads all round; meanwhile ruefully glancing

@@ -1,7 +1,4 @@
-### Chapter 71. 
-The Jeroboam’s Story.
-=====================
-
+# Chapter 71. The Jeroboam’s Story.
 
 Hand in hand, ship and breeze blew on; but the breeze came faster than the
 ship, and soon the *Pequod* began to rock.
@@ -109,7 +106,7 @@ But now Gabriel started to his feet.
 “Think, think of the fevers, yellow and bilious! Beware of the horrible
 plague!”
 
-“Gabriel! Gabriel!” cried Captain Mayhew; “thou must either — “ But that
+“Gabriel! Gabriel!” cried Captain Mayhew; “thou must either —” But that
 instant a headlong wave shot the boat far ahead, and its seethings drowned all
 speech.
 
@@ -117,7 +114,7 @@ speech.
 
 “Think, think of thy whale-boat, stoven and sunk! Beware of the horrible tail!”
 
-“I tell thee again, Gabriel, that — “ But again the boat tore ahead as if
+“I tell thee again, Gabriel, that —” But again the boat tore ahead as if
 dragged by fiends. Nothing was said for some moments, while a succession of
 riotous waves rolled by, which by one of those occasional caprices of the seas
 were tumbling, not heaving it. Meantime, the hoisted sperm whale’s head jogged
@@ -212,7 +209,7 @@ it.”
 “Nay, keep it thyself,” cried Gabriel to Ahab; “thou art soon going that way.”
 
 “Curses throttle thee!” yelled Ahab. “Captain Mayhew, stand by now to receive
-it"; and taking the fatal missive from Starbuck’s hands, he caught it in the
+it”; and taking the fatal missive from Starbuck’s hands, he caught it in the
 slit of the pole, and reached it over towards the boat.  But as he did so, the
 oarsmen expectantly desisted from rowing; the boat drifted a little towards the
 ship’s stern; so that, as if by magic, the letter suddenly ranged along with
@@ -223,6 +220,3 @@ oars, and in that manner the mutinous boat rapidly shot away from the *Pequod.*
 
 As, after this interlude, the seamen resumed their work upon the jacket of the
 whale, many strange things were hinted in reference to this wild affair.
-
-
-

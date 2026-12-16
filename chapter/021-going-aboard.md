@@ -1,7 +1,4 @@
-### Chapter 21.
-Going Aboard.
-==============
-
+# Chapter 21. Going Aboard.
 
 It was nearly six o’clock, but only grey imperfect misty dawn, when we drew
 nigh the wharf.
@@ -136,6 +133,3 @@ It was now clear sunrise. Soon the crew came on board in twos and threes; the
 riggers bestirred themselves; the mates were actively engaged; and several of
 the shore people were busy in bringing various last things on board. Meanwhile
 Captain Ahab remained invisibly enshrined within his cabin.
-
-
-

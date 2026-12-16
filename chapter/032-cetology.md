@@ -1,7 +1,4 @@
-### Chapter 32. 
-Cetology.
-=========
-
+# Chapter 32. Cetology.
 
 Already we are boldly launched upon the deep; but soon we shall be lost in its
 unshored, harbourless immensities. Ere that come to pass; ere the *Pequod’s*
@@ -128,7 +125,6 @@ hitherto authoritatively regarded as alien.\* Hence, all the smaller, spouting,
 and horizontal tailed fish must be included in this ground-plan of Cetology.
 Now, then, come the grand divisions of the entire whale host.
 
-
 > \* I am aware that down to the present time, the fish styled Lamatins and
 > Dugongs (Pig-fish and Sow-fish of the Coffins of Nantucket) are included by
 > many naturalists among the whales. But as these pig-fish are a noisy,
@@ -149,13 +145,13 @@ __Grampus__; of the *Duodecimo,* the __Porpoise.__
 
 ----
 
-### Folios. 
+### Folios.
 
 Among these I here include the following chapters: — __I. The Sperm
 Whale;__ __II. the Right Whale;__ __III. the Fin-back Whale;__ __IV. the Hump-backed
 Whale;__ __V. the Razor-back Whale;__ __VI. the Sulphur-Bottom Whale.__
 
-#### Book I. **(Folio),** Chapter I. (Sperm Whale). 
+#### Book I. **(Folio),** Chapter I. (Sperm Whale).
 
 — This whale, among the English of old vaguely known as the Trumpa whale, and
 the Physeter whale, and the Anvil Headed whale, is the present Cachalot of the
@@ -167,6 +163,8 @@ that valuable substance, spermaceti, is obtained. All his peculiarities will,
 in many other places, be enlarged upon. It is chiefly with his name that I now
 have to do. Philologically considered, it is absurd. Some centuries ago, when
 the Sperm whale was almost wholly unknown in his own proper individuality, and
+when his oil was only accidentally obtained from the stranded fish; in those days
+spermaceti, it would seem, was popularly supposed to be derived from a
 creature identical with the one then known in England as the Greenland or Right
 Whale. It was the idea also, that this same spermaceti was that quickening
 humor of the Greenland Whale which the first syllable of the word literally
@@ -179,7 +177,7 @@ notion so strangely significant of its scarcity. And so the appellation must at
 last have come to be bestowed upon the whale from which this spermaceti was
 really derived.
 
-#### Book I. *(Folio),* Chapter II. (Right Whale). 
+#### Book I. *(Folio),* Chapter II. (Right Whale).
 
 — In one respect this is the most venerable of the leviathans, being the one
 first regularly hunted by man. It yields the article commonly known as
@@ -205,7 +203,7 @@ most inconclusive differences, that some departments of natural history become
 so repellingly intricate. The right whale will be elsewhere treated of at some
 length, with reference to elucidating the sperm whale.
 
-#### Book I. *(Folio),* Chapter III. (Fin-back). 
+#### Book I. *(Folio),* Chapter III. (Fin-back).
 
 — Under this head I reckon a monster which, by the various names of Fin-Back,
 Tall-Spout, and Long-John, has been seen almost in every sea and is commonly
@@ -268,7 +266,7 @@ whales bodily, in their entire liberal volume, and boldly sort them that way.
 And this is the Bibliographical system here adopted; and it is the only one
 that can possibly succeed, for it alone is practicable. To proceed.
 
-#### Book I. *(Folio)* Chapter IV. (Hump-back). 
+#### Book I. *(Folio)* Chapter IV. (Hump-back).
 
 — This whale is often seen on the northern American coast. He has been
 frequently captured there, and towed into harbor. He has a great pack on him
@@ -278,7 +276,7 @@ sperm whale also has a hump though a smaller one. His oil is not very valuable.
 He has baleen. He is the most gamesome and light-hearted of all the whales,
 making more gay foam and white water generally than any other of them.
 
-#### Book I. *(Folio),* Chapter V. (Razor-back). 
+#### Book I. *(Folio),* Chapter V. (Razor-back).
 
 — Of this whale little is known but his name. I have seen him at a distance off
 Cape Horn. Of a retiring nature, he eludes both hunters and philosophers.
@@ -286,7 +284,7 @@ Though no coward, he has never yet shown any part of him but his back, which
 rises in a long sharp ridge. Let him go. I know little more of him, nor does
 anybody else.
 
-#### Book I. *(Folio),* CHAPTER VI. (Sulphur-bottom). 
+#### Book I. *(Folio),* CHAPTER VI. (Sulphur-bottom).
 
 — Another retiring gentleman, with a brimstone belly, doubtless got by scraping
 along the Tartarian tiles in some of his profounder divings. He is seldom seen;
@@ -300,12 +298,11 @@ Thus ends __Book I. *(Folio),*__ and now begins __Book II. *(Octavo).*__
 
 ----
 
-### *Octavoes.*\* 
+### *Octavoes.*\*
 
 — These embrace the whales of middling magnitude, among which present may be
 numbered: — __I., the Grampus;__ __II., the Black fish;__ __III., the
 Narwhale;__ __IV., the Thrasher;__ __V., the Killer.__
-
 
 > \* Why this book of whales is not denominated the Quarto is very plain.
 > Because, while the whales of this order, though smaller than those of the
@@ -313,8 +310,7 @@ Narwhale;__ __IV., the Thrasher;__ __V., the Killer.__
 > yet the bookbinder’s Quarto volume in its dimensioned form does not preserve
 > the shape of the *Folio* volume, but the *Octavo* volume does.
 
-
-#### Book II. *(Octavo),* Chapter I. (Grampus). 
+#### Book II. *(Octavo),* Chapter I. (Grampus).
 
 — Though this fish, whose loud sonorous breathing, or rather blowing, has
 furnished a proverb to landsmen, is so well known a denizen of the deep, yet is
@@ -326,7 +322,7 @@ regularly hunted, though his oil is considerable in quantity, and pretty good
 for light. By some fishermen his approach is regarded as premonitory of the
 advance of the great sperm whale.
 
-#### Book II. *(Octavo),* Chapter II. (Black fish). 
+#### Book II. *(Octavo),* Chapter II. (Black fish).
 
 — I give the popular fishermen’s names for all these fish, for generally they
 are the best.  Where any name happens to be vague or inexpressive, I shall say
@@ -344,7 +340,7 @@ alone by themselves, burn unsavory tallow instead of odorous wax. Though their
 blubber is very thin, some of these whales will yield you upwards of thirty
 gallons of oil.
 
-#### Book II. *(Octavo),* Chapter III. (Narwhale), that is, Nostril whale. 
+#### Book II. *(Octavo),* Chapter III. (Narwhale), that is, Nostril whale.
 
 — Another instance of a curiously named whale, so named I suppose from his
 peculiar horn being originally mistaken for a peaked nose. The creature is some
@@ -384,7 +380,7 @@ ground colour, dotted with round and oblong spots of black.  His oil is very
 superior, clear and fine; but there is little of it, and he is seldom hunted.
 He is mostly found in the circumpolar seas.
 
-#### Book II. *(Octavo),* Chapter IV. (Killer). 
+#### Book II. *(Octavo),* Chapter IV. (Killer).
 
 — Of this whale little is precisely known to the Nantucketer, and nothing at
 all to the professed naturalist. From what I have seen of him at a distance, I
@@ -396,7 +392,7 @@ be taken to the name bestowed upon this whale, on the ground of its
 indistinctness. For we are all killers, on land and on sea; Bonapartes and
 Sharks included.
 
-#### Book II. *(Octavo),* Chapter V. (Thrasher). 
+#### Book II. *(Octavo),* Chapter V. (Thrasher).
 
 — This gentleman is famous for his tail, which he uses for a ferule in
 thrashing his foes. He mounts the *Folio* whale’s back, and as he swims, he
@@ -408,7 +404,7 @@ Thus ends __Book II. *(Octavo),*__ and begins __Book III. *(Duodecimo).*__
 
 ----
 
-### Duodecimoes. 
+### Duodecimoes.
 
 — These include the smaller whales. __I. The Huzza Porpoise.__  __II. The
 Algerine Porpoise.__ __III. The Mealy-mouthed Porpoise.__
@@ -420,7 +416,7 @@ an idea of hugeness. But the creatures set down above as *Duodecimoes* are
 infallibly whales, by the terms of my definition of what a whale is — i.e. a
 spouting fish, with a horizontal tail.
 
-#### Book III. *(Duodecimo),* Chapter 1. (Huzza Porpoise). 
+#### Book III. *(Duodecimo),* Chapter 1. (Huzza Porpoise).
 
 — This is the common porpoise found almost all over the globe. The name is of
 my own bestowal; for there are more than one sort of porpoises, and something
@@ -440,14 +436,14 @@ small that it is not very readily discernible. But the next time you have a
 chance, watch him; and you will then see the great Sperm whale himself in
 miniature.
 
-#### Book III. *(Duodecimo),* Chapter II. (Algerine Porpoise). 
+#### Book III. *(Duodecimo),* Chapter II. (Algerine Porpoise).
 
 — A pirate. Very savage. He is only found, I think, in the Pacific. He is
 somewhat larger than the Huzza Porpoise, but much of the same general make.
 Provoke him, and he will buckle to a shark. I have lowered for him many times,
 but never yet saw him captured.
 
-#### Book III. *(Duodecimo),* Chapter III. (Mealy-mouthed Porpoise). 
+#### Book III. *(Duodecimo),* Chapter III. (Mealy-mouthed Porpoise).
 
 — The largest kind of Porpoise; and only found in the Pacific, so far as it is
 known. The only English name, by which he has hitherto been designated, is that
@@ -491,5 +487,3 @@ of the uncompleted tower. For small erections may be finished by their first
 architects; grand ones, true ones, ever leave the copestone to posterity. God
 keep me from ever completing anything. This whole book is but a draught — nay,
 but the draught of a draught. Oh, Time, Strength, Cash, and Patience!
-
-

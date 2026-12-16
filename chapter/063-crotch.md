@@ -1,7 +1,4 @@
-### Chapter 63. 
-The Crotch.
-===========
-
+# Chapter 63. The Crotch.
 
 Out of the trunk, the branches grow; out of them, the twigs. So, in productive
 subjects, grow the chapters.
@@ -47,6 +44,3 @@ on to the line should the first one be ineffectually darted without recovery.
 All these particulars are faithfully narrated here, as they will not fail to
 elucidate several most important, however intricate passages, in scenes
 hereafter to be painted.
-
-
-

@@ -1,6 +1,4 @@
-### Chapter 88. 
-Schools and Schoolmasters.
-==========================
+# Chapter 88. Schools and Schoolmasters.
 
 The previous chapter gave account of an immense body or herd of Sperm Whales,
 and there was also then given the probable cause inducing those vast
@@ -108,6 +106,3 @@ characteristic of the sexes. Say you strike a Forty-barrel-bull — poor devil!
 all his comrades quit him. But strike a member of the harem school, and her
 companions swim around her with every token of concern, sometimes lingering so
 near her and so long, as themselves to fall a prey.
-
-
-

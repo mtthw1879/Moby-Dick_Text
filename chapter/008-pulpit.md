@@ -1,6 +1,4 @@
-### Chapter 8.
-The Pulpit.
-===========
+# Chapter 8. The Pulpit.
 
 I had not been seated very long ere a man of a certain venerable robustness
 entered; immediately as the storm-pelted door flew back upon admitting him, a
@@ -80,6 +78,3 @@ thence it is the storm of God’s quick wrath is first descried, and the bow mus
 bear the earliest brunt. From thence it is the God of breezes fair or foul is
 first invoked for favourable winds.  Yes, the world’s a ship on its passage
 out, and not a voyage complete; and the pulpit is its prow.
-
-
-

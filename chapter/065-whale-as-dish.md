@@ -1,7 +1,4 @@
-###Chapter 65. 
-The Whale as a Dish.
-====================
-
+# Chapter 65. The Whale as a Dish.
 
 That mortal man should feed upon the creature that feeds his lamp, and, like
 Stubb, eat him by his own light, as you may say; this seems so outlandish a
@@ -83,6 +80,3 @@ same fowl. And with what quill did the Secretary of the Society for the
 Suppression of Cruelty to Ganders formally indite his circulars? It is only
 within the last month or two that that society passed a resolution to patronise
 nothing but steel pens.
-
-
-

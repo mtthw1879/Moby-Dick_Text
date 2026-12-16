@@ -1,7 +1,4 @@
-### Chapter 67. 
-Cutting In.
-===========
-
+# Chapter 67. Cutting In.
 
 It was a Saturday night, and such a Sabbath as followed! Ex officio professors
 of Sabbath breaking are all whalemen. The ivory *Pequod* was turned into what
@@ -60,6 +57,3 @@ the work proceeds; the two tackles hoisting and lowering simultaneously; both
 whale and windlass heaving, the heavers singing, the blubber-room gentlemen
 coiling, the mates scarfing, the ship straining, and all hands swearing
 occasionally, by way of assuaging the general friction.
-
-
-

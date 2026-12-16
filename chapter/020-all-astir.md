@@ -1,7 +1,4 @@
-### Chapter 20.
-All Astir.
-==========
-
+# Chapter 20. All Astir.
 
 A day or two passed, and there was great activity aboard the *Pequod.* Not only
 were the old sails being mended, but new sails were coming on board, and bolts
@@ -80,6 +77,3 @@ think nothing.
 
 At last it was given out that some time next day the ship would certainly sail.
 So next morning, Queequeg and I took a very early start.
-
-
-

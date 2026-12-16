@@ -1,7 +1,4 @@
-### Chapter 46. 
-Surmises.
-=========
-
+# Chapter 46. Surmises.
 
 Though, consumed with the hot fire of his purpose, Ahab in all his thoughts and
 actions ever had in view the ultimate capture of Moby Dick; though he seemed
@@ -88,6 +85,3 @@ known passionate interest in the general pursuit of his profession.
 Be all this as it may, his voice was now often heard hailing the three
 mast-heads and admonishing them to keep a bright look-out, and not omit
 reporting even a porpoise. This vigilance was not long without reward.
-
-
-

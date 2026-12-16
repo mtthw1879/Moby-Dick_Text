@@ -1,7 +1,4 @@
-### Chapter 45. 
-The Affidavit.
-==============
-
+# Chapter 45. The Affidavit.
 
 So far as what there may be of a narrative in this book; and, indeed, as
 indirectly touching one or two very interesting and curious particulars in the
@@ -140,7 +137,6 @@ chief mate of the *Essex* at the time of the tragedy; I have read his plain and
 faithful narrative; I have conversed with his son; and all this within a few
 miles of the scene of the catastrophe.\*
 
-
 > \*The following are extracts from Chace’s narrative: “Every fact seemed to
 > warrant me in concluding that it was anything but chance which directed his
 > operations; he made two several attacks upon the ship, at a short interval
@@ -170,7 +166,6 @@ appearance.”
 In another place — p. 45, — he speaks of *“the mysterious and mortal attack of
 the animal.”*
 
-
 __Secondly:__ The ship *Union,* also of Nantucket, was in the year 1807 totally
 lost off the Azores by a similar onset, but the authentic particulars of this
 catastrophe I have never chanced to encounter, though from the whale hunters I
@@ -199,7 +194,7 @@ by the way, was attached to the Russian Admiral Krusenstern’s famous Discovery
 Expedition in the beginning of the present century.  Captain Langsdorff thus
 begins his seventeenth chapter:
 
-> "By the thirteenth of May our ship was ready to sail, and the next day we
+> “By the thirteenth of May our ship was ready to sail, and the next day we
 > were out in the open sea, on our way to Ochotsh. The weather was very clear
 > and fine, but so intolerably cold that we were obliged to keep on our fur
 > clothing. For some days we had very little wind; it was not till the
@@ -305,6 +300,3 @@ statements together, and reason upon them a bit, you will clearly perceive
 that, according to all human reasoning, Procopius’s sea-monster, that for half
 a century stove the ships of a Roman Emperor, must in all probability have been
 a sperm whale.
-
-
-

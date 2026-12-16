@@ -1,7 +1,4 @@
-### Chapter 35. 
-The Mast-Head.
-==============
-
+# Chapter 35. The Mast-Head.
 
 It was during the more pleasant weather, that in due rotation with the other
 seamen my first mast-head came round.
@@ -175,7 +172,7 @@ whale-fishery furnishes an asylum for many romantic, melancholy, and
 absent-minded young men, disgusted with the carking cares of earth, and seeking
 sentiment in tar and blubber. Childe Harold not unfrequently perches himself
 upon the mast-head of some luckless disappointed whale-ship, and in moody
-phrase ejaculates: — 
+phrase ejaculates: —
 
 > “Roll on, thou deep and dark blue ocean, roll! Ten thousand blubber-hunters
 > sweep over thee in vain.”
@@ -210,6 +207,3 @@ an inch; slip your hold at all; and your identity comes back in horror. Over
 Descartian vortices you hover. And perhaps, at mid-day, in the fairest weather,
 with one half-throttled shriek you drop through that transparent air into the
 summer sea, no more to rise for ever. Heed it well, ye Pantheists!
-
-
-

@@ -1,7 +1,4 @@
-### Chapter 5. 
-Breakfast.
-==========
-
+# Chapter 5. Breakfast.
 
 I quickly followed suit, and descending into the bar-room accosted the grinning
 landlord very pleasantly. I cherished no malice towards him, though he had been
@@ -69,6 +66,3 @@ and hot rolls, and applied his undivided attention to beefsteaks, done rare.
 Enough, that when breakfast was over he withdrew like the rest into the public
 room, lighted his tomahawk-pipe, and was sitting there quietly digesting and
 smoking with his inseparable hat on, when I sallied out for a stroll.
-
-
-

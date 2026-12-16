@@ -1,7 +1,4 @@
-### Chapter 14. 
-Nantucket.
-==========
-
+# Chapter 14. Nantucket.
 
 Nothing more happened on the passage worthy the mentioning; so, after a fine
 run, we safely arrived in Nantucket.
@@ -65,6 +62,3 @@ With the landless gull, that at sunset folds her wings and is rocked to sleep
 between billows; so at nightfall, the Nantucketer, out of sight of land, furls
 his sails, and lays him to his rest, while under his very pillow rush herds of
 walruses and whales.
-
-
-

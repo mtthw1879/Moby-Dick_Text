@@ -1,7 +1,4 @@
-### Chapter 48. 
-The First Lowering.
-===================
-
+# Chapter 48. The First Lowering.
 
 The phantoms, for so they then seemed, were flitting on the other side of the
 deck, and, with a noiseless celerity, were casting loose the tackles and bands
@@ -249,7 +246,7 @@ prairie.
 
 “Look at that chap now,” philosophically drawled Stubb, who, with his unlighted
 short pipe, mechanically retained between his teeth, at a short distance,
-followed after — "He’s got fits, that Flask has. Fits?  yes, give him fits —
+followed after — “He’s got fits, that Flask has. Fits?  yes, give him fits —
 that’s the very word — pitch fits into ’em. Merrily, merrily, hearts-alive.
 Pudding for supper, you know; — merry’s the word.  Pull, babes — pull,
 sucklings — pull, all. But what the devil are you hurrying about? Softly,
@@ -367,6 +364,3 @@ were at last taken up and safely landed on board. Ere the squall came close to,
 the other boats had cut loose from their fish and returned to the ship in good
 time. The ship had given us up, but was still cruising, if haply it might light
 upon some token of our perishing, — an oar or a lance pole.
-
-
-

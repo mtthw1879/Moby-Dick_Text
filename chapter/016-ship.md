@@ -1,6 +1,4 @@
-### Chapter 16. 
-The Ship.
-=========
+# Chapter 16. The Ship.
 
 In bed we concocted our plans for the morrow. But to my surprise and no small
 concern, Queequeg now gave me to understand, that he had been diligently
@@ -163,7 +161,7 @@ crunched by the monstrousest parmacetty that ever chipped a boat! — ah, ah!”
 
 I was a little alarmed by his energy, perhaps also a little touched at the
 hearty grief in his concluding exclamation, but said as calmly as I could,
-"What you say is no doubt true enough, sir; but how could I know there was any
+“What you say is no doubt true enough, sir; but how could I know there was any
 peculiar ferocity in that particular whale, though indeed I might have inferred
 as much from the simple fact of the accident.”
 
@@ -518,6 +516,3 @@ felt it; and it did not disincline me towards him; though I felt impatience at
 what seemed like mystery in him, so imperfectly as he was known to me then.
 However, my thoughts were at length carried in other directions, so that for
 the present dark Ahab slipped my mind.
-
-
-

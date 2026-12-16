@@ -1,7 +1,4 @@
-### Chapter 50. 
-Ahab’s Boat and Crew. Fedallah.
-===============================
-
+# Chapter 50. Ahab’s Boat and Crew. Fedallah.
 
 “Who would have thought it, Flask!” cried Stubb; “if I had but one leg
 you would not catch me in a boat, unless maybe to stop the plug-hole
@@ -13,7 +10,6 @@ That would disable him; but he has one knee, and good part of the other
 left, you know.”
 
 “I don’t know that, my little man; I never yet saw him kneel.”
-
 
 Among whale-wise people it has often been argued whether, considering
 the paramount importance of his life to the success of the voyage, it is
@@ -96,6 +92,3 @@ the sun and the moon why they were created and to what end; when though,
 according to Genesis, the angels indeed consorted with the daughters of
 men, the devils also, add the uncanonical Rabbins, indulged in mundane
 amours.
-
-
-

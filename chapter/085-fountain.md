@@ -1,7 +1,4 @@
-### Chapter 85. 
-The Fountain.
-=============
-
+# Chapter 85. The Fountain.
 
 That for six thousand years — and no one knows how many millions of ages before
 — the great whales should have been spouting all over the sea, and sprinkling
@@ -170,6 +167,3 @@ doubts; many deny; but doubts or denials, few along with them, have intuitions.
 Doubts of all things earthly, and intuitions of some things heavenly; this
 combination makes neither believer nor infidel, but makes a man who regards
 them both with equal eye.
-
-
-

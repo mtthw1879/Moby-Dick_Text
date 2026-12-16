@@ -1,7 +1,4 @@
-### Chapter 30. 
-The Pipe.
-=========
-
+# Chapter 30. The Pipe.
 
 When Stubb had departed, Ahab stood for a while leaning over the bulwarks; and
 then, as had been usual with him of late, calling a sailor of the watch, he
@@ -29,6 +26,3 @@ mine. I’ll smoke no more — ”
 He tossed the still lighted pipe into the sea. The fire hissed in the waves;
 the same instant the ship shot by the bubble the sinking pipe made. With
 slouched hat, Ahab lurchingly paced the planks.
-
-
-

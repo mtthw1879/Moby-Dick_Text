@@ -1,7 +1,4 @@
-### Chapter 41. 
-Moby Dick.
-==========
-
+# Chapter 41. Moby Dick.
 
 I, Ishmael, was one of that crew; my shouts had gone up with the rest; my oath
 had been welded with theirs; and stronger I shouted, and more did I hammer and
@@ -325,6 +322,3 @@ his pick? Who does not feel the irresistible arm drag? What skiff in tow of a
 seventy-four can stand still? For one, I gave myself up to the abandonment of
 the time and the place; but while yet all a-rush to encounter the whale, could
 see naught in that brute but the deadliest ill.
-
-
-

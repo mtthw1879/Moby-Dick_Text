@@ -1,7 +1,4 @@
-### Chapter 76. 
-The Battering-Ram.
-==================
-
+# Chapter 76. The Battering-Ram.
 
 Ere quitting, for the nonce, the Sperm Whale’s head, I would have you, as a
 sensible physiologist, simply — particularly remark its front aspect, in all
@@ -73,6 +70,3 @@ you own the whale, you are but a provincial and sentimentalist in Truth. But
 clear Truth is a thing for salamander giants only to encounter; how small the
 chances for the provincials then? What befell the weakling youth lifting the
 dread goddess’s veil at Lais?
-
-
-

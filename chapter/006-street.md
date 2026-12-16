@@ -1,7 +1,4 @@
-### Chapter 6. 
-The Street.
-===========
-
+# Chapter 6. The Street.
 
 If I had been astonished at first catching a glimpse of so outlandish an
 individual as Queequeg circulating among the polite society of a civilized
@@ -77,6 +74,3 @@ as sunlight in the seventh heavens. Elsewhere match that bloom of theirs, ye
 cannot, save in Salem, where they tell me the young girls breathe such musk,
 their sailor sweethearts smell them miles off shore, as though they were
 drawing nigh the odorous Moluccas instead of the Puritanic sands.
-
-
-

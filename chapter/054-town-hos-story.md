@@ -1,7 +1,4 @@
-### Chapter 54. 
-The *Town-Ho’s* Story.
-====================
-
+# Chapter 54. The *Town-Ho’s* Story.
 
 *(As told at the Golden Inn)*
 
@@ -33,7 +30,6 @@ themselves so that it never transpired abaft the *Pequod’s* main-mast.
 Interweaving in its proper place this darker thread with the story as publicly
 narrated on the ship, the whole of this strange affair I now proceed to put on
 lasting record.
-
 
 > \*The ancient whale-cry upon first sighting a whale from the mast-head, still
 > used by whalemen in hunting the famous Gallipagos terrapin.
@@ -75,7 +71,7 @@ fatality, had it not been for the brutal overbearing of Radney, the mate, a
 Vineyarder, and the bitterly provoked vengeance of Steelkilt, a Lakeman and
 desperado from Buffalo.
 
-““Lakeman! — Buffalo! Pray, what is a Lakeman, and where is Buffalo?’ said Don
+“‘Lakeman! — Buffalo! Pray, what is a Lakeman, and where is Buffalo?’ said Don
 Sebastian, rising in his swinging mat of grass.
 
 “On the eastern shore of our Lake Erie, Don; but — I crave your courtesy — may
@@ -434,7 +430,7 @@ arms below that sought to restrain them. Only three were left.
 
 “‘Better turn to, now?’ said the Captain with a heartless jeer.
 
-““Shut us up again, will ye!’ cried Steelkilt.
+“‘Shut us up again, will ye!’ cried Steelkilt.
 
 “‘Oh certainly,’ the Captain, and the key clicked.
 
@@ -748,6 +744,3 @@ the Holy Book before me that I may touch it.
 gentlemen, is in substance and its great items, true. I know it to be
 true; it happened on this ball; I trod the ship; I knew the crew; I have
 seen and talked with Steelkilt since the death of Radney.’”
-
-
-

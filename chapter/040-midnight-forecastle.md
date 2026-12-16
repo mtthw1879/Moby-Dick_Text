@@ -1,6 +1,4 @@
-### Chapter 40.
-Midnight, Forecastle.
-=====================
+# Chapter 40. Midnight, Forecastle.
 
 *__HARPOONEERS AND SAILORS.__*
 
@@ -9,21 +7,21 @@ in various attitudes, all singing in chorus.]*
 
 > Farewell and adieu to you, Spanish ladies!  
 > Farewell and adieu to you, ladies of Spain!  
-> Our captain’s commanded. —   
+> Our captain’s commanded. —  
 
 *__1ST NANTUCKET SAILOR.__* Oh, boys, don’t be sentimental; it’s bad for the
 digestion! Take a tonic, follow me! *[Sings, and all follow]*
 
-> Our captain stood upon the deck,   
-> A spy-glass in his hand,   
-> A viewing of those gallant whales   
-> That blew at every strand.   
-> Oh, your tubs in your boats, my boys,   
-> And by your braces stand,   
-> And we’ll have one of those fine whales,   
-> Hand, boys, over hand!   
-> So, be cheery, my lads! may your hearts never fail!   
-> While the bold harpooner is striking the whale!   
+> Our captain stood upon the deck,  
+> A spy-glass in his hand,  
+> A viewing of those gallant whales  
+> That blew at every strand.  
+> Oh, your tubs in your boats, my boys,  
+> And by your braces stand,  
+> And we’ll have one of those fine whales,  
+> Hand, boys, over hand!  
+> So, be cheery, my lads! may your hearts never fail!  
+> While the bold harpooner is striking the whale!  
 
 *__MATE’S VOICE FROM THE QUARTER-DECK.__* Eight bells there, forward!
 
@@ -189,7 +187,6 @@ sails! Stand by to reef topsails!
 
 *__ALL.__* The squall! the squall! jump, my jollies! *[They scatter.]*
 
-
 *__PIP__ [Shrinking under the windlass].* Jollies? Lord help such jollies!
 Crish, crash! there goes the jib-stay! Blang-whang! God! Duck lower, Pip, here
 comes the royal yard! It’s worse than being in the whirled woods, the last day
@@ -203,4 +200,3 @@ over like my tambourine — that anaconda of an old man swore ’em in to hunt h
 Oh, thou big white God aloft there somewhere in yon darkness, have mercy on
 this small black boy down here; preserve him from all men that have no bowels
 to feel fear!
-

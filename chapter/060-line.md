@@ -1,7 +1,4 @@
-### Chapter 60. 
-The Line.
-=========
-
+# Chapter 60. The Line.
 
 With reference to the whaling scene shortly to be described, as well as for the
 better understanding of all similar scenes elsewhere presented, I have here to
@@ -122,6 +119,3 @@ death, that mortals realize the silent, subtle, ever-present perils of life.
 And if you be a philosopher, though seated in the whale-boat, you would not at
 heart feel one whit more of terror, than though seated before your evening fire
 with a poker, and not a harpoon, by your side.
-
-
-

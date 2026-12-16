@@ -1,7 +1,4 @@
-### Chapter 26. 
-Knights & Squires.
-==================
-
+# Chapter 26. Knights & Squires.
 
 The chief mate of the *Pequod* was Starbuck, a native of Nantucket, and a
 Quaker by descent. He was a long, earnest man, and though born on an icy coast,
@@ -101,6 +98,3 @@ Thou who didst pick up Andrew Jackson from the pebbles; who didst hurl him upon
 a war-horse; who didst thunder him higher than a throne! Thou who, in all Thy
 mighty, earthly marchings, ever cullest Thy selectest champions from the kingly
 commons; bear me out in it, O God!
-
-
-

@@ -1,7 +1,4 @@
-### Chapter 42. 
-The Whiteness of The Whale.
-===========================
-
+# Chapter 42. The Whiteness of The Whale.
 
 What the white whale was to Ahab, has been hinted; what, at times, he was to
 me, as yet remains unsaid.
@@ -84,12 +81,10 @@ the mass itself, and any other funeral music. Now, in allusion to the white,
 silent stillness of death in this shark, and the mild deadliness of his habits,
 the French call him *Requin.*
 
-
 Bethink thee of the albatross, whence come those clouds of spiritual wonderment
 and pale dread, in which that white phantom sails in all imaginations? Not
 Coleridge first threw that spell; but God’s great, unflattering laureate,
 Nature.\*
-
 
 > \*I remember the first albatross I ever saw. It was during a prolonged gale,
 > in waters hard upon the Antarctic seas. From my forenoon watch below, I
@@ -127,7 +122,6 @@ Captain made a postman of it; tying a lettered, leathern tally round its neck,
 with the ship’s time and place; and then letting it escape. But I doubt not,
 that leathern tally, meant for man, was taken off in Heaven, when the white
 fowl flew to join the wing-folding, the invoking, and adoring cherubim!
-
 
 Most famous in our Western annals and Indian traditions is that of the White
 Steed of the Prairies; a magnificent milk-white charger, large-eyed,
@@ -329,6 +323,3 @@ coloured and colouring glasses upon their eyes, so the wretched infidel gazes
 himself blind at the monumental white shroud that wraps all the prospect around
 him. And of all these things the Albino whale was the symbol. Wonder ye then at
 the fiery hunt?
-
-
-

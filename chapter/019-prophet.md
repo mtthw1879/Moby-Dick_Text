@@ -1,7 +1,4 @@
-### Chapter 19. 
-The Prophet.
-============
-
+# Chapter 19. The Prophet.
 
 “Shipmates, have ye shipped in that ship?”
 
@@ -141,6 +138,3 @@ us or not, and with that intent crossed the way with Queequeg, and on that side
 of it retraced our steps. But Elijah passed on, without seeming to notice us.
 This relieved me; and once more, and finally as it seemed to me, I pronounced
 him in my heart, a humbug.
-
-
-

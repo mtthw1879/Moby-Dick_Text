@@ -1,6 +1,4 @@
-### Chapter 1. 
-Loomings.
-=========
+# Chapter 1. Loomings.
 
 Call me Ishmael. Some years ago — never mind how long precisely — having little
 or no money in my purse, and nothing particular to interest me on shore, I
@@ -184,5 +182,3 @@ flood-gates of the wonder-world swung open, and in the wild conceits that swayed
 me to my purpose, two and two there floated into my inmost soul, endless
 processions of the whale, and, mid most of them all, one grand hooded phantom,
 like a snow hill in the air.
-
-

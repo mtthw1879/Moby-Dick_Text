@@ -1,6 +1,4 @@
-#Chapter 18. 
-His Mark.
-=========
+# Chapter 18. His Mark.
 
 As we were walking down the end of the wharf towards the ship, Queequeg
 carrying his harpoon, Captain Peleg in his gruff voice loudly hailed us from
@@ -65,7 +63,7 @@ fish?”
 Without saying a word, Queequeg, in his wild sort of way, jumped upon the
 bulwarks, from thence into the bows of one of the whale-boats hanging to the
 side; and then bracing his left knee, and poising his harpoon, cried out in
-some such way as this: — 
+some such way as this: —
 
 “Cap’ain, you see him small drop tar on water dere? You see him? well, spose
 him one whale eye, well, den!” and taking sharp aim at it, he darted the iron
@@ -93,7 +91,7 @@ But at this question, Queequeg, who had twice or thrice before taken part in
 similar ceremonies, looked no ways abashed; but taking the offered pen, copied
 upon the paper, in the proper place, an exact counterpart of a queer round
 figure which was tattooed upon his arm; so that through Captain Peleg’s
-obstinate mistake touching his appellative, it stood something like this: — 
+obstinate mistake touching his appellative, it stood something like this: —
 
 > Quohog. his __X__ mark.
 
@@ -139,6 +137,3 @@ Bildad said no more, but buttoning up his coat, stalked on deck, where we
 followed him. There he stood, very quietly overlooking some sailmakers who were
 mending a top-sail in the waist. Now and then he stooped to pick up a patch, or
 save an end of tarred twine, which otherwise might have been wasted.
-
-
-

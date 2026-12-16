@@ -1,7 +1,4 @@
-### Chapter 72. 
-The Monkey-Rope.
-================
-
+# Chapter 72. The Monkey-Rope.
 
 In the tumultuous business of cutting-in and attending to a whale, there is
 much running backwards and forwards among the crew. Now hands are wanted here,
@@ -59,7 +56,6 @@ caution, you may possibly escape these and the multitudinous other evil chances
 of life. But handle Queequeg’s monkey-rope heedfully as I would, sometimes he
 jerked it so, that I came very near sliding overboard. Nor could I possibly
 forget that, do what I would, I only had the management of one end of it.\*
-
 
 > \*The monkey-rope is found in all whalers; but it was only in the *Pequod*
 > that the monkey and his holder were ever tied together. This improvement upon
@@ -154,6 +150,3 @@ When Stubb reappeared, he came with a dark flask in one hand, and a sort of
 tea-caddy in the other. The first contained strong spirits, and was handed to
 Queequeg; the second was Aunt Charity’s gift, and that was freely given to the
 waves.
-
-
-

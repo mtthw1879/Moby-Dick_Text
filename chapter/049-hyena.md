@@ -1,7 +1,4 @@
-### Chapter 49. 
-The Hyena.
-==========
-
+# Chapter 49. The Hyena.
 
 There are certain queer times and occasions in this strange mixed affair we
 call life when a man takes this whole universe for a vast practical joke,
@@ -50,7 +47,7 @@ entire case. Considering, therefore, that squalls and capsizings in the water
 and consequent bivouacks on the deep, were matters of common occurrence in this
 kind of life; considering that at the superlatively critical instant of going
 on to the whale I must resign my life into the hands of him who steered the
-boat--oftentimes a fellow who at that very moment is in his impetuousness upon
+boat — oftentimes a fellow who at that very moment is in his impetuousness upon
 the point of scuttling the craft with his own frantic stampings; considering
 that the particular disaster to our own particular boat was chiefly to be
 imputed to Starbuck’s driving on to his whale almost in the teeth of a squall,
@@ -75,6 +72,3 @@ conscience sitting inside the bars of a snug family vault.
 Now then, thought I, unconsciously rolling up the sleeves of my frock, here
 goes for a cool, collected dive at death and destruction, and the devil fetch
 the hindmost.
-
-
-

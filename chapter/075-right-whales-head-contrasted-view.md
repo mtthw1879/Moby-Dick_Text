@@ -1,7 +1,4 @@
-### Chapter 75. 
-The Right Whale’s Head — Contrasted View.
-========================================
-
+# Chapter 75. The Right Whale’s Head — Contrasted View.
 
 Crossing the deck, let us now have a good long look at the Right Whale’s head.
 
@@ -61,7 +58,6 @@ Hackluyt uses the following elegant language: “There are about two hundred and
 fifty fins growing on each side of his upper __chop,__ which arch over his
 tongue on each side of his mouth.”
 
-
 > \*This reminds us that the Right Whale really has a sort of whisker, or
 > rather a moustache, consisting of a few scattered white hairs on the upper
 > part of the outer end of the lower jaw. Sometimes these tufts impart a rather
@@ -109,6 +105,3 @@ firmly to embrace the jaw. Does not this whole head seem to speak of an
 enormous practical resolution in facing death? This Right Whale I take to have
 been a Stoic; the Sperm Whale, a Platonian, who might have taken up Spinoza in
 his latter years.
-
-
-

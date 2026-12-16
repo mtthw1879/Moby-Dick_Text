@@ -1,7 +1,4 @@
-### Chapter 82. 
-The Honour and Glory of Whaling.
-================================
-
+# Chapter 82. The Honour and Glory of Whaling.
 
 There are some enterprises in which a careful disorderliness is the true
 method.
@@ -99,6 +96,3 @@ is called a horseman?
 
 Perseus, St. George, Hercules, Jonah, and Vishnoo! there’s a member-roll for
 you! What club but the whaleman’s can head off like that?
-
-
-

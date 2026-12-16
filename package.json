@@ -1,0 +1,7 @@
+{
+  "name": "moby-dick-reading-edition",
+  "private": true,
+  "scripts": { "test": "node edition.mjs", "build": "node edition.mjs --build" },
+  "engines": { "node": ">=20" },
+  "dependencies": { "marked": "17.0.5" }
+}

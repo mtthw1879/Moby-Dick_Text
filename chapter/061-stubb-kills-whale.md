@@ -1,7 +1,4 @@
-### Chapter 61. 
-Stubb Kills a Whale.
-====================
-
+# Chapter 61. Stubb Kills a Whale.
 
 If to Starbuck the apparition of the Squid was a thing of portents, to Queequeg
 it was quite a different object.
@@ -123,7 +120,6 @@ taken, so that the line began holding its place. The boat now flew through the
 boiling water like a shark all fins. Stubb and Tashtego here changed places —
 stem for stern — a staggering business truly in that rocking commotion.
 
-
 > \* Partly to show the indispensableness of this act, it may here be stated,
 > that, in the old Dutch fishery, a mop was used to dash the running line with
 > water; in many other ships, a wooden piggin, or bailer, is set apart for that
@@ -187,6 +183,3 @@ flanks into the sea. His heart had burst!
 “Yes; both pipes smoked out!” and withdrawing his own from his mouth, Stubb
 scattered the dead ashes over the water; and, for a moment, stood thoughtfully
 eyeing the vast corpse he had made.
-
-
-

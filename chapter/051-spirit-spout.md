@@ -1,6 +1,4 @@
-### Chapter 51. 
-The Spirit-Spout.
-=================
+# Chapter 51. The Spirit-Spout.
 
 Days, weeks passed, and under easy sail, the ivory *Pequod* had slowly swept
 across four several cruising-grounds; that off the Azores; off the Cape de
@@ -124,7 +122,6 @@ His lantern swung from his tightly clenched hand. Though the body was erect,
 the head was thrown back so that the closed eyes were pointed towards the
 needle of the tell-tale that swung from a beam in the ceiling.\*
 
-
 > \*The cabin-compass is called the tell-tale, because without going to the
 > compass at the helm, the Captain, while below, can inform himself of the
 > course of the ship.
@@ -133,6 +130,3 @@ needle of the tell-tale that swung from a beam in the ceiling.\*
 
 Terrible old man! thought Starbuck with a shudder, sleeping in this gale, still
 thou steadfastly eyest thy purpose.
-
-
-

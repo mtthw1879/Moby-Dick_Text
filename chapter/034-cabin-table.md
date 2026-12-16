@@ -1,7 +1,4 @@
-### Chapter 34.
-The Cabin-Table.
-================
-
+# Chapter 34. The Cabin-Table.
 
 It is noon; and Dough-Boy, the steward, thrusting his pale loaf-of-bread face
 from the cabin-scuttle, announces dinner to his lord and master; who, sitting
@@ -182,6 +179,3 @@ Missouri. And as when Spring and Summer had departed, that wild Logan of the
 woods, burying himself in the hollow of a tree, lived out the winter there,
 sucking his own paws; so, in his inclement, howling old age, Ahab’s soul, shut
 up in the caved trunk of his body, there fed upon the sullen paws of its gloom!
-
-
-

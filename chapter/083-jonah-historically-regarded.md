@@ -1,7 +1,4 @@
-### Chapter 83. 
-Jonah Historically Regarded.
-============================
-
+# Chapter 83. Jonah Historically Regarded.
 
 Reference was made to the historical story of Jonah and the whale in the
 preceding chapter. Now some Nantucketers rather distrust this historical story
@@ -16,7 +13,7 @@ this: — He had one of those quaint old-fashioned Bibles, embellished with
 curious, unscientific plates; one of which represented Jonah’s whale with two
 spouts in his head — a peculiarity only true with respect to a species of the
 Leviathan (the Right Whale, and the varieties of that order), concerning which
-the fishermen have this saying, “A penny roll would choke him"; his swallow is
+the fishermen have this saying, “A penny roll would choke him”; his swallow is
 so very small.  But, to this, Bishop Jebb’s anticipative answer is ready. It is
 not necessary, hints the Bishop, that we consider Jonah as tombed in the
 whale’s belly, but as temporarily lodged in some part of his mouth. And this
@@ -68,6 +65,3 @@ Besides, to this day, the highly enlightened Turks devoutly believe in the
 historical story of Jonah. And some three centuries ago, an English traveller
 in old Harris’s Voyages, speaks of a Turkish Mosque built in honour of Jonah,
 in which Mosque was a miraculous lamp that burnt without any oil.
-
-
-

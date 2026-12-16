@@ -1,7 +1,4 @@
-### Chapter 87. 
-The Grand Armada.
-=================
-
+# Chapter 87. The Grand Armada.
 
 The long and narrow peninsula of Malacca, extending south-eastward from the
 territories of Birmah, forms the most southerly point of all Asia.  In a
@@ -321,7 +318,6 @@ becomes entangled with the hempen one, so that the cub is thereby trapped. Some
 of the subtlest secrets of the seas seemed divulged to us in this enchanted
 pond. We saw young Leviathan amours in the deep.\*
 
-
 > \* The sperm whale, as with all other species of the Leviathan, but unlike
 > most other fish, breeds indifferently at all seasons; after a gestation which
 > may probably be set down at nine months, producing but one at a time; though
@@ -416,5 +412,3 @@ saying in the Fishery, — __the more whales the less fish.__ Of all the
 drugged whales only one was captured. The rest contrived to escape for
 the time, but only to be taken, as will hereafter be seen, by some other
 craft than the *Pequod.*
-
-

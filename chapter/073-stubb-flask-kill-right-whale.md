@@ -1,6 +1,4 @@
-### Chapter 73. 
-Stubb and Flask Kill a Right Whale; and Then Have a Talk Over Him.
-==================================================================
+# Chapter 73. Stubb and Flask Kill a Right Whale; and Then Have a Talk Over Him.
 
 It must be borne in mind that all this time we have a Sperm Whale’s prodigious
 head hanging to the *Pequod’s* side. But we must let it continue hanging there
@@ -78,7 +76,7 @@ notice how that tusk of his is a sort of carved into a snake’s head, Stubb?”
 
 “Sink him! I never look at him at all; but if ever I get a chance of a dark
 night, and he standing hard by the bulwarks, and no one by; look down there,
-Flask" — pointing into the sea with a peculiar motion of both hands — "Aye,
+Flask” — pointing into the sea with a peculiar motion of both hands — “Aye,
 will I! Flask, I take that Fedallah to be the devil in disguise. Do you believe
 that cock and bull story about his having been stowed away on board ship? He’s
 the devil, I say. The reason why you don’t see his tail, is because he tucks it
@@ -213,6 +211,3 @@ chanced so to stand, that the Parsee occupied his shadow; while, if the
 Parsee’s shadow was there at all it seemed only to blend with, and lengthen
 Ahab’s. As the crew toiled on, Laplandish speculations were bandied among them,
 concerning all these passing things.
-
-
-

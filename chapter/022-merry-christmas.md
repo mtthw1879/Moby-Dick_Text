@@ -1,7 +1,4 @@
-### Chapter 22. 
-Merry Christmas.
-================
-
+# Chapter 22. Merry Christmas.
 
 At length, towards noon, upon the final dismissal of the ship’s riggers, and
 after the *Pequod* had been hauled out from the wharf, and after the
@@ -88,7 +85,7 @@ elephant, vast curving icicles depended from the bows.
 
 Lank Bildad, as pilot, headed the first watch, and ever and anon, as the old
 craft deep dived into the green seas, and sent the shivering frost all over
-her, and the winds howled, and the cordage rang, his steady notes were heard, — 
+her, and the winds howled, and the cordage rang, his steady notes were heard, —
 
 > “Sweet fields beyond the swelling flood, Stand dressed in living green.  So
 > to the Jews old Canaan stood, While Jordan rolled between.”
@@ -152,6 +149,3 @@ hurried him over the side, and both dropt into the boat.
 Ship and boat diverged; the cold, damp night breeze blew between; a screaming
 gull flew overhead; the two hulls wildly rolled; we gave three heavy-hearted
 cheers, and blindly plunged like fate into the lone Atlantic.
-
-
-

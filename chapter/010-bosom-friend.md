@@ -1,6 +1,4 @@
-### Chapter 10. 
-A Bosom Friend.
-===============
+# Chapter 10. A Bosom Friend.
 
 Returning to the Spouter-Inn from the Chapel, I found Queequeg there quite
 alone; he having left the Chapel before the benediction some time.  He was
@@ -127,6 +125,3 @@ disclosures between friends. Man and wife, they say, there open the very bottom
 of their souls to each other; and some old couples often lie and chat over old
 times till nearly morning. Thus, then, in our hearts’ honeymoon, lay I and
 Queequeg — a cosy, loving pair.
-
-
-

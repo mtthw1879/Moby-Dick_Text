@@ -1,7 +1,4 @@
-### Chapter 57. 
-Of Whales in Paint; in Teeth; in Wood; in Sheet-Iron; in Stone; in Mountains; in Stars.
-================================================================================
-
+# Chapter 57. Of Whales in Paint; in Teeth; in Wood; in Sheet-Iron; in Stone; in Mountains; in Stars.
 
 On Tower-hill, as you go down to the London docks, you may have seen a crippled
 beggar (or *kedger*, as the sailors say) holding a painted board before him,
@@ -89,6 +86,3 @@ With a frigate’s anchors for my bridle-bitts and fasces of harpoons for spurs,
 would I could mount that whale and leap the topmost skies, to see whether the
 fabled heavens with all their countless tents really lie encamped beyond my
 mortal sight!
-
-
-

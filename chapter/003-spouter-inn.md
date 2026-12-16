@@ -1,6 +1,4 @@
-### Chapter 3.  
-The Spouter-Inn.  
-================
+# Chapter 3. The Spouter-Inn.
 
 Entering that gable-ended Spouter-Inn, you found yourself in a wide, low,
 straggling entry with old-fashioned wainscots, reminding one of the bulwarks of
@@ -165,7 +163,7 @@ Virginia. When the revelry of his companions had mounted to its height, this man
 slipped away unobserved, and I saw no more of him till he became my comrade on
 the sea. In a few minutes, however, he was missed by his shipmates, and being,
 it seems, for some reason a huge favourite with them, they raised a cry of
-“Bulkington! Bulkington! where’s Bulkington?“ and darted out of the house in
+“Bulkington! Bulkington! where’s Bulkington?” and darted out of the house in
 pursuit of him.
 
 It was now about nine o’clock, and the room seeming almost supernaturally quiet
@@ -283,7 +281,7 @@ whether I shall be in all respects safe to spend the night with him. And in the
 first place, you will be so good as to unsay that story about selling his head,
 which if true I take to be good evidence that this harpooneer is stark mad, and
 I’ve no idea of sleeping with a madman; and you, sir, *you* I mean, landlord,
-*YOU, sir, by trying to induce me to do so knowingly, would thereby render
+*you*, sir, by trying to induce me to do so knowingly, would thereby render
 yourself liable to a criminal prosecution.”
 
 “Wall,” said the landlord, fetching a long breath, “that’s a purty long sarmon
@@ -510,15 +508,12 @@ sleep with a sober cannibal than a drunken Christian.
 “Landlord,” said I, “tell him to stash his tomahawk there, or pipe, or whatever
 you call it; tell him to stop smoking, in short, and I will turn in with him.
 But I don’t fancy having a man smoking in bed with me.  It’s dangerous. Besides,
-I ain’t insured.” 
+I ain’t insured.”
 
 This being told to Queequeg, he at once complied, and again politely motioned me
-to get into bed — rolling over to one side as much as to say — “I won't touch a
+to get into bed — rolling over to one side as much as to say — “I won’t touch a
 leg of ye.”
 
 “Good night, landlord,” said I, “you may go.”
 
 I turned in, and never slept better in my life.
-
-
-

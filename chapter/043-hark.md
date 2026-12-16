@@ -1,7 +1,4 @@
-### Chapter 43. 
-Hark!
-=====
-
+# Chapter 43. Hark!
 
 “*Hist!* Did you hear that noise, Cabaco?”
 
@@ -43,6 +40,3 @@ knows something of it too. I heard Stubb tell Flask, one morning watch, that
 there was something of that sort in the wind.”
 
 “Tish! the bucket!”
-
-
-

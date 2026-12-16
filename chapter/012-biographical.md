@@ -1,7 +1,4 @@
-### Chapter 12.
-Biographical.
-=============
-
+# Chapter 12. Biographical.
 
 Queequeg was a native of Rokovoko, an island far away to the West and South. It
 is not down in any map; true places never are.
@@ -77,5 +74,3 @@ known to merchant seamen.
 His story being ended with his pipe’s last dying puff, Queequeg embraced me,
 pressed his forehead against mine, and blowing out the light, we rolled over
 from each other, this way and that, and very soon were sleeping.
-
-

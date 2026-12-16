@@ -1,33 +1,27 @@
-Moby-Dick
-=========
+# Moby-Dick, or, The Whale
 
-## *Moby-Dick, or, The Whale* 
-##### by Herman Melville. 
+*Herman Melville*
 
-I’m prettifying my favorite book about a supernatural fish<sup>1</sup>, one chapter at a time.
+[Contents](CONTENTS.md) · [Front matter](chapter/000-front-matter.md) · [Loomings](chapter/001-loomings.md) · [Epilogue](chapter/136-epilogue.md)
 
-----
+This reading edition contains all 135 chapters, the epilogue, Etymology and Extracts. The numbered Markdown files in [chapter](chapter/) are the editable text. Each chapter begins with one top-level heading. The file numbers 000 and 136 designate the front matter and epilogue.
 
-### Computerish stuff
+## Source and editorial record
 
-The text in this project is written entirely in [Markdown](http://daringfireball.net/projects/markdown/) ([Github flavor](https://help.github.com/articles/github-flavored-markdown)). 
+The reference is the [bundled transcription](2701.txt) of [Project Gutenberg eBook 2701](https://www.gutenberg.org/ebooks/2701), dated January 3, 2009. Keep that file byte-for-byte intact. See the [license](license.txt), [restoration record](RESTORATION.md), [original editing notes](notes.md) and [former introduction](history/original-readme.md).
 
-Plain-text source file is `2701.txt`. Chapters converted to Markdown are in the `/chapters/` directory. 
+## Build an offline book
 
-Just crack open the `*.md` files in your favorite text editor or a Markdown editor like [Mou](http://mouapp.com), and enjoy. 
+With Node.js 20 or newer and npm, run these commands from the repository root.
 
-----
+```sh
+npm install --ignore-scripts
+npm test
+npm run build
+```
 
-### Legalish stuff
+Open `dist/Moby-Dick.html` in a browser. The reader includes linked contents, previous and next links, light and dark colors, print styles and the license. It has no external assets or runtime scripts. The build also regenerates [CONTENTS.md](CONTENTS.md).
 
-Based on the [Project Gutenberg](http://www.gutenberg.org/ebooks/2701) [Plain Text UTF-8 file](http://www.gutenberg.org/cache/epub/2701/pg2701.txt).
+## Make an edit
 
-> This eBook is for the use of anyone anywhere at no cost and with almost no restrictions whatsoever.  You may copy it, give it away or re-use it under the terms of the Project Gutenberg License included with this eBook or online at [www.gutenberg.org](http://www.gutenberg.org)
-
-*(Full Project Gutenberg license also included in this repository as __license.txt__.)*
-
----- 
-
-### Footnotes
-
-<sup>1</sup> See Chapter 32, “Cetology.”
+Edit a Markdown file, run the checks and inspect the rendered passage. Preserve wording and spelling. Record suspected source errors in [RESTORATION.md](RESTORATION.md) with their source lines. Keep the two trailing spaces on verse lines that require a hard break. Use one blank line between paragraphs.

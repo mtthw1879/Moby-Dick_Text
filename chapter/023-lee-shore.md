@@ -1,7 +1,4 @@
-### Chapter 23. 
-The Lee Shore.
-==============
-
+# Chapter 23. The Lee Shore.
 
 Some chapters back, one Bulkington was spoken of, a tall, newlanded mariner,
 encountered in New Bedford at the inn.
@@ -35,4 +32,3 @@ dashed upon the lee, even if that were safety!  For worm-like, then, oh! who
 would craven crawl to land! Terrors of the terrible! is all this agony so vain?
 Take heart, take heart, O Bulkington! Bear thee grimly, demigod! Up from the
 spray of thy ocean-perishing — straight up, leaps thy apotheosis!
-

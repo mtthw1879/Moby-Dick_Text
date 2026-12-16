@@ -1,7 +1,4 @@
-### Chapter 27. 
-Knights & Squires.
-==================
-
+# Chapter 27. Knights & Squires.
 
 Stubb was the second mate. He was a native of Cape Cod; and hence, according to
 local usage, was called a Cape-Cod-man. A happy-go-lucky; neither craven nor
@@ -139,6 +136,3 @@ Pip — he never did — oh, no! he went before. Poor Alabama boy! On the grim
 prelusive of the eternal time, when sent for, to the great quarter-deck on
 high, he was bid strike in with angels, and beat his tambourine in glory;
 called a coward here, hailed a hero there!
-
-
-

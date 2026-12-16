@@ -1,7 +1,4 @@
-### Chapter 31. 
-Queen Mab.
-==========
-
+# Chapter 31. Queen Mab.
 
 Next morning Stubb accosted Flask.
 
@@ -70,6 +67,3 @@ What’s that he shouts? Hark!”
 queer about that, eh? A white whale — did ye mark that, man?  Look ye — there’s
 something special in the wind. Stand by for it, Flask.  Ahab has that that’s
 bloody on his mind. But, mum; he comes this way.”
-
-
-
